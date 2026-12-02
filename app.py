@@ -4,7 +4,7 @@ from groq import Groq
 
 
 # Groq API
-client = Groq(api_key=os.environ('GROQ_API_KEY'))
+client = Groq(api_key=os.environ['GROQ_API_KEY'])
 
 # Groq LLM
 def ask_groq(question):
